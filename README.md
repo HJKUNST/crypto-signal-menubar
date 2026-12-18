@@ -1,4 +1,26 @@
-# new-menubar-app
+# Crypto Signal Menubar
+
+A macOS menu bar app that shows how much more USDT and USDC cost in Korea. I kept switching between Binance and Upbit to compare the two prices, so I built a menu bar item that puts them in the same currency.
+
+![The menu bar app open: ten token prices, USDC and USDT with their Korean premium, and the display mode menu.](https://lkkunst1.xyz/works/more/crypto-signal-menubar.webp)
+
+- Ten token prices from Binance; USDT and USDC in won from Upbit, with the premium over the USD/KRW rate
+- Pinned mode keeps one to three tokens in the menu bar; auto mode rotates through all of them every 3 seconds
+- Runs without a Dock icon and refreshes every 2 minutes
+- Swift and AppKit (NSStatusBar, NSMenu), QuartzCore for the carousel animation
+
+Build and run from the terminal:
+
+```
+xcodebuild -scheme "new-menubar-app" -configuration Debug -derivedDataPath "./DerivedData" build
+open "./DerivedData/Build/Products/Debug/new-menubar-app.app"
+```
+
+Case study: [lkkunst1.xyz/works/more/crypto-signal-menubar](https://lkkunst1.xyz/works/more/crypto-signal-menubar)
+
+---
+
+## 한국어
 
 macOS 메뉴바에서 실시간 암호화폐 가격을 표시하는 앱입니다.  
 상위 10개 암호화폐 가격을 표시하고, USDT/USDC의 김치프리미엄/Spread를 계산하여 보여줍니다.
